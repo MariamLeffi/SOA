@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<magasin>
+    <!-- Liste des fournisseurs -->
+    <fournisseurs id="1">
+        <nom>Ali</nom>
+        <pays>Sfax</pays>
+        <email>Ali@gmail.com</email>
+    </fournisseurs>
+
+    <fournisseurs id="2">
+        <nom>Mohamed</nom>
+        <pays>Tunis</pays>
+        <email>Mohamed@gmail.com</email>
+    </fournisseurs>
+
+    <fournisseurs id="3">
+        <nom>Hedi</nom>
+        <pays>Mahdia</pays>
+        <email>Hedi@gmail.com</email>
+    </fournisseurs>
+
+    <fournisseurs id="4">
+        <nom>Fatma</nom>
+        <pays>Sousse</pays>
+        <email>Fatma@gmail.com</email>
+    </fournisseurs>
+
+    <fournisseurs id="5">
+        <nom>Youssef</nom>
+        <pays>Monastir</pays>
+        <email>Youssef@gmail.com</email>
+    </fournisseurs>
+
+    <!-- Liste des produits -->
+    <produits id="1" disponible="true">
+        <nom>Ordinateur portable</nom>
+        <prix>2500.000</prix>
+        <quantite>10</quantite>
+        <categorie>Informatique</categorie>
+        <fournisseurId>1</fournisseurId>
+    </produits>
+
+    <produits id="2" disponible="false">
+        <nom>Imprimante laser</nom>
+        <prix>800.000</prix>
+        <quantite>0</quantite>
+        <categorie>Bureautique</categorie>
+        <fournisseurId>2</fournisseurId>
+    </produits>
+
+    <produits id="3" disponible="true">
+        <nom>Clavier mécanique</nom>
+        <prix>120.000</prix>
+        <quantite>25</quantite>
+        <categorie>Accessoires</categorie>
+        <fournisseurId>3</fournisseurId>
+    </produits>
+
+    <produits id="4" disponible="true">
+        <nom>Souris sans fil</nom>
+        <prix>60.000</prix>
+        <quantite>40</quantite>
+        <categorie>Accessoires</categorie>
+        <fournisseurId>4</fournisseurId>
+    </produits>
+
+    <produits id="5" disponible="true">
+        <nom>Écran 24 pouces</nom>
+        <prix>900.000</prix>
+        <quantite>15</quantite>
+        <categorie>Informatique</categorie>
+        <fournisseurId>5</fournisseurId>
+    </produits>
+
+    <produits id="6" disponible="true">
+        <nom>Disque dur externe</nom>
+        <prix>250.000</prix>
+        <quantite>30</quantite>
+        <categorie>Stockage</categorie>
+        <fournisseurId>1</fournisseurId>
+    </produits>
+
+    <produits id="7" disponible="false">
+        <nom>Scanner de bureau</nom>
+        <prix>600.000</prix>
+        <quantite>0</quantite>
+        <categorie>Bureautique</categorie>
+        <fournisseurId>2</fournisseurId>
+    </produits>
+
+</magasin>
